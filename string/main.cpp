@@ -19,7 +19,7 @@ int main() {
 
         else if (new_word) {
             text[i] = toupper(text[i]);
-            new_word = false;
+            new_word = false ;
         }
         else {
             text[i] = tolower(text[i]);
